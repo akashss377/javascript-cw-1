@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<p id="result"></p>
+<p id="updated"></p>
+<script>
+    let tshirt_q = 5;
+    let tshirt_price = 400;
+
+    let cap_q=3;
+    let cap_price = 150;
+     let total = ( tshirt_q * tshirt_price) + ( cap_q * cap_price);
+     document.getElementById("result").innerHTML=" total earning :-"+ total;
+     tshirt_price = 450;
+     let new_price =(tshirt_q * tshirt_price)+(cap_q*cap_price)
+     document.getElementById("updated").innerHTML=" updated earning :- " + new_price;
+</script>
+</body>
+</html>
